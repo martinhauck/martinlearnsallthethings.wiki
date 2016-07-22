@@ -1,2 +1,3 @@
 * [[Home]]
 * [[Languages]]
+  * [[JavaScript]]
