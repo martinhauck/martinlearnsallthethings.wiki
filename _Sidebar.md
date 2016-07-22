@@ -1,2 +1,2 @@
-Home
-* Tings
+* [[Home]]
+* [[Tings]]
