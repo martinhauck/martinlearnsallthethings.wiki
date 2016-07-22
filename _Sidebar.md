@@ -1,3 +1,4 @@
 * [[Home]]
 * [[Languages]]
  * [[JavaScript]]
+  * [[Angular]]
